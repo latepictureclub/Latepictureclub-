@@ -1871,5 +1871,11 @@ const B64_NEW = {
 };
 document.querySelectorAll('img[data-b64]').forEach(function(el) { el.src = B64_NEW[el.dataset.b64]; });
 humainImgs.push(B64_NEW.h12, B64_NEW.h13, B64_NEW.h14);
+// Lien direct : latepictureclub.com/#daniele ouvre l'article « Courir pour Danièle »
+(function(){
+  function openFromHash(){ if (/^#(daniele|courir-pour-daniele)$/i.test(location.hash)) setTimeout(function(){ openModal('modal-expo'); }, 600); }
+  if (document.readyState === 'complete') openFromHash(); else window.addEventListener('load', openFromHash);
+  window.addEventListener('hashchange', openFromHash);
+})();
 </script>
 </body></html>
